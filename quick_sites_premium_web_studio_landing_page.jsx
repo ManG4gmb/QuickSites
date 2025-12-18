@@ -115,8 +115,8 @@ export default function QuickSitesLanding() {
               <Rocket className="w-5 h-5" />
             </div>
             <div className="leading-tight">
-              <div className="font-extrabold text-xl">QuickSites</div>
-              <div className="text-xs text-muted-foreground">Websites that grow your business</div>
+              <div className="font-extrabold text-xl">RealtyEdge</div>
+              <div className="text-xs text-muted-foreground">Actionable real estate investment sites</div>
             </div>
           </div>
           <nav className="hidden md:flex items-center gap-6 text-sm">
@@ -127,7 +127,7 @@ export default function QuickSitesLanding() {
             <a href="#faq" className="hover:opacity-80">FAQ</a>
           </nav>
           <div className="flex items-center gap-3">
-            <a href={`tel:${CONTACT.phoneTel}`} aria-label={`Call QuickSites at ${CONTACT.phoneDisplay}`} className="flex items-center gap-2 text-sm font-medium" data-testid="header-phone">
+            <a href={`tel:${CONTACT.phoneTel}`} aria-label={`Call RealtyEdge at ${CONTACT.phoneDisplay}`} className="flex items-center gap-2 text-sm font-medium" data-testid="header-phone">
               <Phone className="w-4 h-4" /> {CONTACT.phoneDisplay}
             </a>
             <Button asChild variant="outline"><a href="#contact">Contact</a></Button>
@@ -140,25 +140,25 @@ export default function QuickSitesLanding() {
       <Section className="py-12 sm:py-16 lg:py-24">
         <div className="grid lg:grid-cols-2 gap-10 items-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
-            <Badge className="rounded-full px-3 py-1 text-xs"><Sparkles className="w-3 h-3 mr-1"/>New: 7-day launch option</Badge>
+            <Badge className="rounded-full px-3 py-1 text-xs"><Sparkles className="w-3 h-3 mr-1"/>New: brokerage-grade research pages</Badge>
             <h1 className="mt-4 text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.15]" data-testid="hero-title">
-              Top‑of‑the‑line websites that are <span className="underline decoration-dashed decoration-2 underline-offset-4">fast</span>, <span className="underline decoration-dashed decoration-2 underline-offset-4">beautiful</span>, and <span className="underline decoration-dashed decoration-2 underline-offset-4">built to convert</span>.
+              Real estate investment sites that look <span className="underline decoration-dashed decoration-2 underline-offset-4">institutional</span> and convert like <span className="underline decoration-dashed decoration-2 underline-offset-4">Fidelity</span> and <span className="underline decoration-dashed decoration-2 underline-offset-4">Charles Schwab</span>.
             </h1>
             <p className="mt-4 text-lg text-muted-foreground max-w-xl">
-              QuickSites designs and ships high‑performance websites that help small businesses look premium, rank higher, and win more customers.
+              RealtyEdge builds premium, data-rich experiences for REIT sponsors, fractional ownership platforms, and investor relations teams — with the polish of leading brokerages and the clarity retail investors expect.
             </p>
             <div className="mt-6 flex flex-col sm:flex-row gap-3">
               <Button size="lg" asChild data-testid="cta-start">
-                <a href="#pricing" className="inline-flex items-center">Start your site <ArrowRight className="w-4 h-4 ml-2"/></a>
+                <a href="#pricing" className="inline-flex items-center">Book a launch <ArrowRight className="w-4 h-4 ml-2"/></a>
               </Button>
               <Button size="lg" variant="outline" asChild>
-                <a href="#work">See recent work</a>
+                <a href="#work">See investor sites</a>
               </Button>
             </div>
             <div className="mt-8 grid grid-cols-3 gap-6">
-              <Stat value="95+" label="5‑star reviews"/>
-              <Stat value="<1s" label="First contentful paint"/>
-              <Stat value="3x" label="Avg. lead increase"/>
+              <Stat value="14" label="brokerage-inspired layouts"/>
+              <Stat value="2.1M+" label="market datapoints indexed"/>
+              <Stat value="38%" label="avg. lift in investor signups"/>
             </div>
           </motion.div>
 
@@ -170,12 +170,12 @@ export default function QuickSitesLanding() {
               </CardHeader>
               <CardContent className="grid grid-cols-2 gap-4">
                 {[
-                  { icon: Layout, title: "Custom design" },
-                  { icon: Smartphone, title: "Mobile‑first" },
-                  { icon: Search, title: "SEO built‑in" },
+                  { icon: Layout, title: "Investor-grade UI" },
+                  { icon: Smartphone, title: "Mobile‑first PPMs" },
+                  { icon: Search, title: "Data-backed SEO" },
                   { icon: Zap, title: "Blazing performance" },
-                  { icon: Shield, title: "Security best‑practices" },
-                  { icon: LineChart, title: "Analytics + funnels" },
+                  { icon: Shield, title: "Compliance-minded" },
+                  { icon: LineChart, title: "Brokerage analytics" },
                 ].map((f, i) => (
                   <div key={i} className="flex items-center gap-3">
                     <div className="w-9 h-9 rounded-xl bg-muted grid place-items-center">{React.createElement(f.icon, { className: "w-4 h-4" })}</div>
@@ -191,8 +191,8 @@ export default function QuickSitesLanding() {
       {/* Work */}
       <Section id="work" className="py-16">
         <div className="text-center mb-10">
-          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">Recent Work</h2>
-          <p className="mt-2 text-muted-foreground">Hand‑picked projects built for speed, clarity, and conversion.</p>
+          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">Flagship investor experiences</h2>
+          <p className="mt-2 text-muted-foreground">Data-forward landing pages, portfolio hubs, and capital raise funnels.</p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {[1,2,3,4,5,6].map((i) => (
@@ -201,11 +201,11 @@ export default function QuickSitesLanding() {
                 <Globe className="w-10 h-10 opacity-70" />
               </div>
               <CardHeader>
-                <CardTitle className="text-lg">Project {i}</CardTitle>
-                <CardDescription>High‑conversion landing + CMS</CardDescription>
+                <CardTitle className="text-lg">Institutional site {i}</CardTitle>
+                <CardDescription>Brokerage-style dashboards with real-time market signals</CardDescription>
               </CardHeader>
               <CardContent className="flex items-center justify-between">
-                <div className="text-sm text-muted-foreground">Launched in 3 weeks</div>
+                <div className="text-sm text-muted-foreground">Launched in 10 business days</div>
                 <Button size="sm" variant="outline">View</Button>
               </CardContent>
             </Card>
@@ -216,39 +216,39 @@ export default function QuickSitesLanding() {
       {/* Features */}
       <Section id="features" className="py-16">
         <div className="text-center mb-10">
-          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">Everything you need. Nothing you don’t.</h2>
-          <p className="mt-2 text-muted-foreground">A surgical set of features focused on growing your business.</p>
+          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">Everything a modern investor portal needs</h2>
+          <p className="mt-2 text-muted-foreground">Designed with cues from Fidelity, Vanguard, Schwab, and real estate capital markets desks.</p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <Feature icon={Layout} title="Conversion‑first design" desc="Clean, premium layouts engineered to turn visitors into leads."/>
-          <Feature icon={Search} title="Technical SEO" desc="Schema, sitemaps, meta, and performance — dialed in from day one."/>
-          <Feature icon={Zap} title="Speed obsessed" desc="Core Web Vitals that pass. CDN, caching, and image optimization baked in."/>
-          <Feature icon={Cpu} title="Modern stack" desc="React, Tailwind, headless CMS, forms, and analytics — future‑proof."/>
-          <Feature icon={Shield} title="Secure by design" desc="Best practices, SSL, bot/honeypot protection, and updates handled."/>
-          <Feature icon={MessageSquare} title="Easy edits" desc="CMS so you can update copy, images, and blogs without code."/>
+          <Feature icon={Layout} title="Conversion‑first design" desc="Fidelity-quality layouts with crisp fund cards and allocation charts."/>
+          <Feature icon={Search} title="Technical SEO" desc="Search-friendly asset pages with market schema, sitemaps, and metadata."/>
+          <Feature icon={Zap} title="Speed obsessed" desc="Core Web Vitals green zone, CDN, caching, and image optimization built-in."/>
+          <Feature icon={Cpu} title="Modern stack" desc="React + headless CMS with brokerage-like watchlists and filters."/>
+          <Feature icon={Shield} title="Secure by design" desc="Compliance cues, SSL, bot protection, and privacy-forward consent flows."/>
+          <Feature icon={MessageSquare} title="Investor comms" desc="Announcements, quarterly decks, and automated updates that feel premium."/>
         </div>
       </Section>
 
       {/* Pricing */}
       <Section id="pricing" className="py-16">
         <div className="text-center mb-10">
-          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">Simple pricing that scales with you</h2>
-          <p className="mt-2 text-muted-foreground">Transparent packages with everything you need to launch right.</p>
+          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">Structured like a capital raise</h2>
+          <p className="mt-2 text-muted-foreground">Flat-fee builds tuned for real estate fundraising, investor relations, and analyst-ready reporting.</p>
         </div>
 
         <Tabs defaultValue="pro" className="w-full">
           <TabsList className="grid grid-cols-3 max-w-xl mx-auto">
-            <TabsTrigger value="starter">Starter</TabsTrigger>
-            <TabsTrigger value="pro">Pro</TabsTrigger>
-            <TabsTrigger value="elite">Elite</TabsTrigger>
+            <TabsTrigger value="starter">Analyst</TabsTrigger>
+            <TabsTrigger value="pro">Institutional</TabsTrigger>
+            <TabsTrigger value="elite">Platform</TabsTrigger>
           </TabsList>
           <TabsContent value="starter">
             <PricingCard
-              tier="Starter"
-              price="$799"
-              tagline="Perfect for new businesses"
-              features={["1‑3 pages", "Mobile‑first design", "Basic SEO setup", "Contact form", "1 round of revisions"]}
-              cta="Start Starter"
+              tier="Analyst"
+              price="$1,250"
+              tagline="For quick deal pages and one-pagers"
+              features={["Up to 4 pages", "Performance-grade fund overview", "Data-backed SEO setup", "Lead capture + CRM handoff", "2 rounds of revisions"]}
+              cta="Start Analyst"
               onCtaClick={() => goToCheckout("starter")}
               primaryTestId="start-starter"
             />
@@ -256,22 +256,22 @@ export default function QuickSitesLanding() {
           <TabsContent value="pro">
             <PricingCard
               highlight
-              tier="Pro"
-              price="$1,999"
-              tagline="Our most popular"
-              features={["Up to 8 pages", "Blog or CMS", "Advanced SEO + speed", "Analytics + funnels", "3 rounds of revisions", "1 month support"]}
-              cta="Start Pro"
+              tier="Institutional"
+              price="$3,500"
+              tagline="Investor experiences that feel like Fidelity"
+              features={["Up to 12 pages", "Asset library + CMS", "Market data embeds + charts", "Analytics tuned for funnels", "Integration guidance for Fidelity/Schwab links", "1 month of support"]}
+              cta="Start Institutional"
               onCtaClick={() => goToCheckout("pro")}
               primaryTestId="start-pro"
             />
           </TabsContent>
           <TabsContent value="elite">
             <PricingCard
-              tier="Elite"
-              price="$4,500+"
-              tagline="Custom build for scale"
-              features={["Unlimited pages", "Custom components", "API integrations", "Ecommerce or member area", "A/B testing setup", "Priority support"]}
-              cta="Start Elite"
+              tier="Platform"
+              price="$7,500+"
+              tagline="Full-stack investor portal build"
+              features={["Unlimited pages", "Custom dashboards + API data", "Brokerage-style onboarding", "Investor updates + docs", "Dedicated capital raise funnels", "Priority support + QA"]}
+              cta="Start Platform"
               onCtaClick={() => goToCheckout("elite")}
               primaryTestId="start-elite"
             />
@@ -282,16 +282,16 @@ export default function QuickSitesLanding() {
       {/* Process */}
       <Section id="process" className="py-16">
         <div className="text-center mb-10">
-          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">A clean 5‑step process</h2>
-          <p className="mt-2 text-muted-foreground">From idea to live site in as little as 7 days.</p>
+          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">A capital-markets grade workflow</h2>
+          <p className="mt-2 text-muted-foreground">From positioning to investor-ready launch in as little as 10 days.</p>
         </div>
         <div className="grid md:grid-cols-5 gap-4">
           {[
-            { icon: Phone, title: "Discover", desc: "We learn your goals and audience." },
-            { icon: Layout, title: "Design", desc: "Wireframes → polished UI." },
-            { icon: Cpu, title: "Build", desc: "Fast, accessible, secure." },
-            { icon: Search, title: "Optimize", desc: "SEO + analytics + speed." },
-            { icon: Rocket, title: "Launch", desc: "Train, handoff, celebrate!" },
+            { icon: Phone, title: "Discover", desc: "Target investors, channels, and target raise articulated." },
+            { icon: Layout, title: "Design", desc: "Wireframes modeled after top brokerages and REIT IR hubs." },
+            { icon: Cpu, title: "Build", desc: "High-speed React build with CMS and data integrations." },
+            { icon: Search, title: "Optimize", desc: "SEO, analytics, and CRM routed to your raise team." },
+            { icon: Rocket, title: "Launch", desc: "Compliance review, handoff, and A/B-ready rollout." },
           ].map((s, i) => (
             <Card key={i} className="relative overflow-hidden">
               <CardHeader>
@@ -308,24 +308,24 @@ export default function QuickSitesLanding() {
       <Section id="faq" className="py-16">
         <div className="text-center mb-10">
           <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">Frequently asked</h2>
-          <p className="mt-2 text-muted-foreground">Short, clear answers to common questions.</p>
+          <p className="mt-2 text-muted-foreground">Built for investment teams, marketing, and compliance partners.</p>
         </div>
         <Accordion type="single" collapsible className="max-w-3xl mx-auto">
           <AccordionItem value="q1">
             <AccordionTrigger>How fast can you launch?</AccordionTrigger>
-            <AccordionContent>Our 7‑day Launch is available for focused sites with clear content. Most projects complete in 2–4 weeks.</AccordionContent>
+            <AccordionContent>Focused deal pages ship in 7–10 days. Full investor portals with CMS and data integrations typically run 3–4 weeks.</AccordionContent>
           </AccordionItem>
           <AccordionItem value="q2">
-            <AccordionTrigger>Do you provide content or photos?</AccordionTrigger>
-            <AccordionContent>Yes — we can write on‑brand copy and source licensed photography as add‑ons, or work with your assets.</AccordionContent>
+            <AccordionTrigger>Can you mirror the feel of Fidelity, Vanguard, or Schwab?</AccordionTrigger>
+            <AccordionContent>Yes. We borrow proven patterns from top brokerages — navigation, fund cards, research panels, and onboarding flows — while keeping your brand front and center.</AccordionContent>
           </AccordionItem>
           <AccordionItem value="q3">
-            <AccordionTrigger>What platform do you use?</AccordionTrigger>
-            <AccordionContent>We build on modern React frameworks with a headless CMS for easy edits, and can ship on WordPress if required.</AccordionContent>
+            <AccordionTrigger>What platforms and data sources can you plug in?</AccordionTrigger>
+            <AccordionContent>We build on modern React frameworks with a headless CMS. We can embed market data (REIT indices, interest rates), connect to your CRM, and link out to Fidelity, Schwab, or Pershing account actions.</AccordionContent>
           </AccordionItem>
           <AccordionItem value="q4">
-            <AccordionTrigger>Can you maintain our site?</AccordionTrigger>
-            <AccordionContent>Absolutely. We offer monthly care plans that cover updates, backups, monitoring, and small tasks.</AccordionContent>
+            <AccordionTrigger>How do you handle compliance?</AccordionTrigger>
+            <AccordionContent>We design with disclaimers, risk language, and gated data blocks in mind, and can collaborate with your counsel or broker-dealer reviewers for final approval.</AccordionContent>
           </AccordionItem>
         </Accordion>
       </Section>
@@ -333,16 +333,16 @@ export default function QuickSitesLanding() {
       {/* Contact */}
       <Section id="contact" className="py-16">
         <div className="text-center mb-10">
-          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">Tell us about your project</h2>
-          <p className="mt-2 text-muted-foreground">We’ll reply within one business day.</p>
+          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">Tell us about your raise or investor portal</h2>
+          <p className="mt-2 text-muted-foreground">We’ll respond within one business day with timelines and next steps.</p>
         </div>
         <Card className="max-w-3xl mx-auto">
           <CardContent className="pt-6 grid md:grid-cols-2 gap-4">
             <Input placeholder="Your name" />
             <Input placeholder="Email" type="email" />
-            <Input placeholder="Business / brand" />
-            <Input placeholder="Budget (optional)" />
-            <Textarea className="md:col-span-2" rows={5} placeholder="What are you trying to achieve?"/>
+            <Input placeholder="Fund / platform" />
+            <Input placeholder="Target launch date" />
+            <Textarea className="md:col-span-2" rows={5} placeholder="Share your goals, target investors, and data sources."/>
             <div className="md:col-span-2 flex items-center justify-between">
               <div className="text-xs text-muted-foreground flex items-center gap-2"><Shield className="w-3 h-3"/>No spam. Ever.</div>
               <Button size="lg">Request proposal</Button>
@@ -386,11 +386,11 @@ export default function QuickSitesLanding() {
               </CardContent>
             </Card>
           </div>
-          <div className="mt-10 p-4 rounded-xl border bg-muted/40">
-            <div className="font-medium mb-2">After payment, contact us to personalize your site:</div>
+            <div className="mt-10 p-4 rounded-xl border bg-muted/40">
+            <div className="font-medium mb-2">After payment, contact us to personalize your investor experience:</div>
             <div className="grid sm:grid-cols-3 gap-2 text-sm">
               <a href={`sms:${CONTACT.phoneTel}`} className="inline-flex items-center gap-2 border rounded-lg px-3 py-2"><Phone className="w-4 h-4"/> Text us</a>
-              <a href={`mailto:${CONTACT.email}?subject=QuickSites%20Order`} className="inline-flex items-center gap-2 border rounded-lg px-3 py-2"><MessageSquare className="w-4 h-4"/> Email us</a>
+              <a href={`mailto:${CONTACT.email}?subject=RealtyEdge%20Order`} className="inline-flex items-center gap-2 border rounded-lg px-3 py-2"><MessageSquare className="w-4 h-4"/> Email us</a>
               <a href={`tel:${CONTACT.phoneTel}`} className="inline-flex items-center gap-2 border rounded-lg px-3 py-2"><Phone className="w-4 h-4"/> Call us</a>
             </div>
           </div>
@@ -401,10 +401,10 @@ export default function QuickSitesLanding() {
       <Section id="after-payment" className="py-16">
         <div className="max-w-2xl mx-auto text-center">
           <h2 className="text-3xl font-extrabold">Thanks — we got your order!</h2>
-          <p className="mt-2 text-muted-foreground">Now tell us exactly what to build. Tap any option below:</p>
+          <p className="mt-2 text-muted-foreground">Now tell us exactly which investor story, metrics, and compliance notes to highlight:</p>
           <div className="mt-6 grid sm:grid-cols-3 gap-4 text-sm">
             <a href={`sms:${CONTACT.phoneTel}`} className="inline-flex items-center gap-2 border rounded-lg px-3 py-2"><Phone className="w-4 h-4"/> Text us</a>
-            <a href={`mailto:${CONTACT.email}?subject=QuickSites%20Project%20Details`} className="inline-flex items-center gap-2 border rounded-lg px-3 py-2"><MessageSquare className="w-4 h-4"/> Email us</a>
+            <a href={`mailto:${CONTACT.email}?subject=RealtyEdge%20Project%20Details`} className="inline-flex items-center gap-2 border rounded-lg px-3 py-2"><MessageSquare className="w-4 h-4"/> Email us</a>
             <a href={`tel:${CONTACT.phoneTel}`} className="inline-flex items-center gap-2 border rounded-lg px-3 py-2"><Phone className="w-4 h-4"/> Call us</a>
           </div>
         </div>
@@ -414,12 +414,12 @@ export default function QuickSitesLanding() {
       <footer className="border-t mt-16">
         <Section className="py-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
           <div>
-            <div className="font-extrabold text-xl">QuickSites</div>
-            <p className="text-sm text-muted-foreground mt-2">Premium websites for growing businesses.</p>
+            <div className="font-extrabold text-xl">RealtyEdge</div>
+            <p className="text-sm text-muted-foreground mt-2">Premium investor experiences for real estate capital markets.</p>
             <div className="mt-4 flex flex-wrap gap-2">
               <Badge variant="secondary" className="rounded-full">Web Design</Badge>
-              <Badge variant="secondary" className="rounded-full">SEO</Badge>
-              <Badge variant="secondary" className="rounded-full">Performance</Badge>
+              <Badge variant="secondary" className="rounded-full">Investor Relations</Badge>
+              <Badge variant="secondary" className="rounded-full">Market Data</Badge>
             </div>
           </div>
           <div>
@@ -447,7 +447,7 @@ export default function QuickSitesLanding() {
             </ul>
           </div>
         </Section>
-        <div className="text-center text-xs text-muted-foreground pb-8">© {new Date().getFullYear()} QuickSites. All rights reserved.</div>
+        <div className="text-center text-xs text-muted-foreground pb-8">© {new Date().getFullYear()} RealtyEdge. All rights reserved.</div>
       </footer>
     </div>
   );
@@ -523,7 +523,7 @@ export function CheckoutDialog({ open, onOpenChange, tier, price, phone, email }
           <div className="font-medium mb-2">After payment, contact us to personalize your site:</div>
           <div className="grid sm:grid-cols-3 gap-2 text-sm">
             <a href={`sms:${phone}`} className="inline-flex items-center gap-2 border rounded-lg px-3 py-2" data-testid="contact-sms"><Phone className="w-4 h-4"/> Text us</a>
-            <a href={`mailto:${email}?subject=QuickSites%20${tier}%20Order`} className="inline-flex items-center gap-2 border rounded-lg px-3 py-2" data-testid="contact-email"><MessageSquare className="w-4 h-4"/> Email us</a>
+            <a href={`mailto:${email}?subject=RealtyEdge%20${tier}%20Order`} className="inline-flex items-center gap-2 border rounded-lg px-3 py-2" data-testid="contact-email"><MessageSquare className="w-4 h-4"/> Email us</a>
             <a href={`tel:${phone}`} className="inline-flex items-center gap-2 border rounded-lg px-3 py-2" data-testid="contact-call"><Phone className="w-4 h-4"/> Call us</a>
           </div>
         </div>
@@ -544,17 +544,17 @@ export async function runSmokeTests() {
     const tests = [
       { name: "Header phone visible", pass: html.includes("(910) 620-9167") && html.includes("tel:+19106209167") },
       { name: "Nav has Work link", pass: html.includes('href="#work"') },
-      { name: "Hero CTA present", pass: html.includes("Start your site") },
-      { name: "Pricing tiers render", pass: html.includes("Starter") && html.includes("Pro") && html.includes("Elite") },
-      { name: "Portfolio has 6 projects", pass: html.includes("Project 6") },
+      { name: "Hero CTA present", pass: html.includes("Book a launch") },
+      { name: "Pricing tiers render", pass: html.includes("Analyst") && html.includes("Institutional") && html.includes("Platform") },
+      { name: "Portfolio has 6 projects", pass: html.includes("Institutional site 6") },
       { name: "No object serialized", pass: !html.includes("[object Object]") },
       { name: "After-payment section present", pass: html.includes("after-payment") },
     ];
 
     // Also render the optional CheckoutDialog to ensure link templates are valid
     const { renderToString: r2s } = await import("react-dom/server");
-    const modal = r2s(
-      <CheckoutDialog open tier="Starter" price="$799" phone={CONTACT.phoneTel} email={CONTACT.email} onOpenChange={() => {}} />
+      const modal = r2s(
+      <CheckoutDialog open tier="Analyst" price="$1,250" phone={CONTACT.phoneTel} email={CONTACT.email} onOpenChange={() => {}} />
     );
     tests.push(
       { name: "Checkout dialog renders", pass: modal.includes("data-testid=\"checkout-modal\"") },
